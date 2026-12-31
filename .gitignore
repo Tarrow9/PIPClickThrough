@@ -1,0 +1,7 @@
+# Local builds and debugger output
+*.exe
+*.pdb
+/.vs/
+
+# Old image retained by Windows when replacing a running EXE
+/PiPClickThrough.exe~RF*.TMP
